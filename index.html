@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My- Jwellery</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">My Sachin</div>
+      <div class="nav-icons">
+        <button id="search-btn"><i class="fas fa-search"></i></button>
+        <button id="cart-btn">
+          <i class="fas fa-shopping-cart"></i> (<span id="cart-count">0</span>)
+        </button>
+        <button><i class="fas fa-user"></i></button>
+      </div>
+    </header>
+    <section class="collection">
+      <div class="collection1">
+        <ul id="collection2">
+          <li><a href="#">DIAMOND</a></li>
+          <li><a href="#">GLOD</a></li>
+          <li><a href="#">GEMSTONE</a></li>
+          <li><a href="#">UNCUT DIAMONAD</a></li>
+          <li><a href="#">PLATINUM</a></li>
+          <li><a href="#">GOLD COINS</a></li>
+          <li><a href="#">SILVER</a></li>
+          <li><a href="#">WATCHES</a></li>
+          <li><a href="#">GIFTS</a></li>
+          <li><a href="#">JELLERY</a></li>
+          <li><a href="#">GIFT CARDS</a></li>
+          <li><a href="#">GOLDRATE</a></li>
+          
+        </ul>
+       
+      </div>
+
+
+    </section>
+    <section class="hero-section">
+      <div class="hero-content">
+        <a href="#" class="shop-now-btn">Shop Now</a>
+      </div>
+    </section>
+
+    <section class="products-section">
+      <h2>✨ Latest Jewels</h2>
+      <div class="product-grid" id="product-grid">
+        <!-- Hardcoded product cards -->
+        <div class="product-card">
+          <div class="product-image-container">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKLND6SQgvMo6sigxY9ynXdZ-J-5QiZvRkKA&shttps://wallpapers.com/images/hd/jewellery-background-2445-x-2048-mr9lm638l3scj69h.jpg"
+              alt="Gold drop earrings"
+              class="product-actual-image"
+            />
+          </div>
+          <div class="product-name">Golden Drop Earrings</div>
+          <div class="product-price">₹45,000</div>
+          <button class="add-to-cart-btn" data-id="1">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-image-container">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFuiOkb2AtUn0MZAgKkcvYCSfuM2vijN9tNw&s"
+              alt="White gold diamond ring"
+              class="product-actual-image"
+            />
+          </div>
+          <div class="product-name">White Gold Ring</div>
+          <div class="product-price">₹78,000</div>
+          <button class="add-to-cart-btn" data-id="2">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-image-container">
+            <img
+              src="https://smarsjewelry.com/cdn/shop/files/1435.1.jpg?v=1728388618"
+              alt="Gold pendant set"
+              class="product-actual-image"
+            />
+          </div>
+          <div class="product-name">Pendant Set</div>
+          <div class="product-price">₹32,000</div>
+          <button class="add-to-cart-btn" data-id="3">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-image-container">
+            <img
+              src="https://wallpapers.com/images/hd/jewellery-background-2445-x-2048-mr9lm638l3scj69h.jpg"
+              alt="Diamond bracelet"
+              class="product-actual-image"
+            />
+          </div>
+          <div class="product-name">Diamond Bracelet</div>
+          <div class="product-price">₹1,25,000</div>
+          <button class="add-to-cart-btn" data-id="4">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-image-container">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKLND6SQgvMo6sigxY9ynXdZ-J-5QiZvRkKA&shttps://wallpapers.com/images/hd/jewellery-background-2445-x-2048-mr9lm638l3scj69h.jpg"
+              alt="Gold drop earrings"
+              class="product-actual-image"
+            />
+          </div>
+          <div class="product-name">Golden Drop Earrings</div>
+          <div class="product-price">₹45,000</div>
+          <button class="add-to-cart-btn" data-id="1">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-image-container">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFuiOkb2AtUn0MZAgKkcvYCSfuM2vijN9tNw&s"
+              alt="White gold diamond ring"
+              class="product-actual-image"
+            />
+          </div>
+          <div class="product-name">White Gold Ring</div>
+          <div class="product-price">₹78,000</div>
+          <button class="add-to-cart-btn" data-id="2">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-image-container">
+            <img
+              src="https://smarsjewelry.com/cdn/shop/files/1435.1.jpg?v=1728388618"
+              alt="Gold pendant set"
+              class="product-actual-image"
+            />
+          </div>
+          <div class="product-name">Pendant Set</div>
+          <div class="product-price">₹32,000</div>
+          <button class="add-to-cart-btn" data-id="3">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-image-container">
+            <img
+              src="https://wallpapers.com/images/hd/jewellery-background-2445-x-2048-mr9lm638l3scj69h.jpg"
+              alt="Diamond bracelet"
+              class="product-actual-image"
+            />
+          </div>
+          <div class="product-name">Diamond Bracelet</div>
+          <div class="product-price">₹1,25,000</div>
+          <button class="add-to-cart-btn" data-id="4">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3>🛍️ Product Categories</h3>
+          <ul class="">
+            <li><a href="#"></a>>Gold Jewellery</li>
+            <li><a href="#">Diamond Jewellery</a></li>
+            <li><a href="#">Rings & Bracelets</a></li>
+            <li><a href="#">Gifting Collection</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>📞 Contact Us</h3>
+          <p>Email: kumarsachin27815@gmail.com</p>
+          <p>Phone: +91 6207473835</p>
+          <p>Address: 123, Jewellery Marg, BHOPAL</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>🔗 Follow Us</h3>
+          <div class="social-links">
+            <a href="https://www.facebook.com/" target="_blank"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="https://www.instagram.com/" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://www.twitter.com/" target="_blank"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="https://www.youtube.com/" target="_blank"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>2025 my Clone (Demo). | All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
